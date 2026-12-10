@@ -5,7 +5,7 @@
 **Live app:** `TODO: paste the client .vercel.app URL`  
 **Live API:** `TODO: paste the server .vercel.app URL`
 
-**Team:** Princess Karyll A. Chavez · Krisha Mae Dador (BSIT 3-A) · Instructor: Hazel Jean Pesino  
+**Team:** Princess Karyll A. Chavez · Krisha Mae Dador (BSIT 3-A) 
 **Roles:** `TODO: who did the database, API, React pages, hosting, docs`
 
 **Stack:** React (Vite) + React Router · Node/Express REST API · PostgreSQL on Supabase · Vercel (two projects).
