@@ -1,4 +1,3 @@
-// All fetch calls live here. Online: VITE_API_URL is the Vercel API. Locally: your laptop's Express.
 const API = (import.meta.env.VITE_API_URL || "http://localhost:3000") + "/api";
 let token = localStorage.getItem("cecs_token");
 export const setToken = t => { token = t; t ? localStorage.setItem("cecs_token", t) : localStorage.removeItem("cecs_token"); };
