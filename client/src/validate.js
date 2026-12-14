@@ -1,4 +1,3 @@
-// Shared rules: the same file is used in the browser (client/src/validate.js) and on the server (SR3).
 export const STATUSES = ["Pending", "Approved", "Rejected", "Completed"];
 export const CONDITIONS = ["Good", "Fair", "Damaged"];
 export const INCIDENT_TYPES = ["Damage", "Malfunction", "Missing part", "Other"];
