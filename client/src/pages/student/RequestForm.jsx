@@ -9,7 +9,7 @@ import { validateRequest } from "../../validate.js";
 const FIELDS = ["category_id", "purpose", "request_date", "requested_start", "requested_end"];
 const blank = () => ({ category_id: "", purpose: "", request_date: new Date().toLocaleDateString("en-CA"), requested_start: "09:00", requested_end: "11:00" });
 
-// Request Equipment (create) and Edit request (update): same form, pre-filled when editing
+// Request Equipment 
 export default function RequestForm() {
   const { id } = useParams(), nav = useNavigate(), { user } = useAuth();
   const [f, setF] = useState(blank), [errs, setErrs] = useState({}), [top, setTop] = useState([]);
@@ -30,7 +30,7 @@ export default function RequestForm() {
   const set = e => setF({ ...f, [e.target.name]: e.target.value });
   const p = k => ({ id: k, name: k, value: f[k], onChange: set, className: errs[k] ? "bad" : "", "aria-invalid": !!errs[k], "aria-describedby": errs[k] ? k + "-error" : undefined });
 
-  async function submit(e) {
+  async function submit(e) { //send req
     e.preventDefault();
     const v = validateRequest(f);
     setErrs(v); setTop([]);
