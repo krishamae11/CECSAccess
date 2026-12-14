@@ -367,7 +367,7 @@ The following screenshots demonstrate the main interfaces and responsive layout 
 <img width="1917" height="977" alt="Screenshot 2026-12-15 042200" src="https://github.com/user-attachments/assets/1cf5a711-2cda-441f-b961-dec45cf2ae3f" />
 
 ### C. Mobile Responsive View (360px)
-<img width="432" height="960" alt="91e0bde4-23da-49da-a718-ea7d6160e5a9" src="https://github.com/user-attachments/assets/79470e7f-ca57-4a27-b03f-eb9770b1e06c" />
+<img width="1225" height="923" alt="Screenshot 2026-12-15 065027" src="https://github.com/user-attachments/assets/da6052fc-e47b-4494-8a4a-c11c59059dbd" />
 
 
 ---
