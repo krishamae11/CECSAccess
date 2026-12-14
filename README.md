@@ -3,13 +3,12 @@
 
 **Purpose:** Qualified CEC students request to use selected college equipment (PCs, projectors, AutoCAD workstations, welding machines) without an instructor present. Staff review requests, assign units, and record condition, usage, incidents, and maintenance.
 
-**Live app:** `TODO: paste the client .vercel.app URL`  
-**Live API:** `TODO: paste the server .vercel.app URL`  
-**GitHub Repository:** `TODO: paste repository URL`
+**Live app:** `https://cecsaccess.vercel.app`  
+**Live API:** `https://cecsaccessserver.vercel.app`  
+**GitHub Repository:** `https://github.com/krishamae11/CECSAccess.git`
 
 **Team:** Princess Karyll A. Chavez · Krisha Mae Dador (BSIT 3-A)  
-**Instructor:** Hazel Jean Pesino  
-**Roles:** `TODO: who did the database, API, React pages, hosting, docs`
+**Instructor:** Mr. Rowell John Artiaga
 
 **Stack:** React (Vite) + React Router · Node/Express REST API · PostgreSQL on Supabase · Vercel (two projects).
 
@@ -274,7 +273,7 @@ The project uses two separate Vercel projects connected to the same GitHub repos
 4. Deploy the backend.
 5. Test the API using its deployed URL.
 
-**Live API:** `TODO: paste the server .vercel.app URL`
+**Live API:** `https://cecsaccessserver.vercel.app`
 
 ### C. Vercel Frontend Deployment
 
@@ -282,15 +281,15 @@ The project uses two separate Vercel projects connected to the same GitHub repos
 2. Set the Root Directory to `client`.
 3. Add the environment variable:
 
-   `VITE_API_URL = your deployed server URL`
+   `VITE_API_URL = https://cecsaccess.vercel.app`
+   
+5. Deploy the frontend.
+6. Copy the deployed frontend URL.
+7. Return to the backend Vercel project.
+8. Set `CLIENT_URL` to the deployed frontend URL.
+9. Redeploy the backend.
 
-4. Deploy the frontend.
-5. Copy the deployed frontend URL.
-6. Return to the backend Vercel project.
-7. Set `CLIENT_URL` to the deployed frontend URL.
-8. Redeploy the backend.
-
-**Live App:** `TODO: paste the client .vercel.app URL`
+**Live App:** https://cecsaccess.vercel.app/login
 
 The `client/vercel.json` configuration supports React Router deep links, allowing pages such as `/requests/3` to work after refreshing the browser.
 
@@ -312,7 +311,7 @@ The original database was developed using MySQL. Some modifications were necessa
 - `updated_at ON UPDATE CURRENT_TIMESTAMP` was replaced with `updated_at = NOW()` in the update routes.
 - Added `staff.staff_number` and `password_hash` to student and staff records to support application login. Passwords are stored as scrypt hashes, not plain text.
 - `equipment_assignment.assignment_status` gained `Awaiting return` to distinguish student completion from the staff-recorded return.
-- `incident_record.reported_by` (staff) became optional, and `reported_by_student_id` was added to allow students to report incidents.
+- `incident_record.reported_by` (staff) became optional, and `incident_record` was added to allow students to report incidents.
 - Database triggers and business rules were moved into Express routes.
 
 Additional business rules implemented in the backend include:
@@ -385,17 +384,17 @@ The following screenshots demonstrate the main interfaces and responsive layout 
 
 **Institution:** Partido State University
 
-**Instructor:** Hazel Jean Pesino
+**Instructor:** Mr. Rowell John Artiaga
 
 **Team Members:**
 - Princess Karyll A. Chavez
 - Krisha Mae Dador
 
-**Live Application:** `TODO: paste client URL`
+**Live Application:** https://cecsaccess.vercel.app
 
-**Live API:** `TODO: paste server URL`
+**Live API:** https://cecsaccessserver.vercel.app
 
-**GitHub Repository:** `TODO: paste repository URL`
+**GitHub Repository:** https://github.com/krishamae11/CECSAccess.git
 
 ---
 
