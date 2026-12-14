@@ -4,8 +4,7 @@
 **Purpose:** Qualified CEC students request to use selected college equipment (PCs, projectors, AutoCAD workstations, welding machines) without an instructor present. Staff review requests, assign units, and record condition, usage, incidents, and maintenance.
 
 **Live app:** https://cecsaccess.vercel.app  
-**Live API:** https://cecsaccessserver.vercel.app
-
+**Live API:** https://cecsaccessserver.vercel.app   
 **GitHub Repository:** https://github.com/krishamae11/CECSAccess.git
 
 **Team:** Princess Karyll A. Chavez · Krisha Mae Dador (BSIT 3-A)  
