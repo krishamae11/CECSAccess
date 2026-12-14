@@ -11,7 +11,7 @@ const app = express();
 app.use(express.json());
 app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173" }));
 
-// Login: student number or staff number + password. Same generic error for both failures.
+// Login: student number or staff number + password
 app.post("/api/login", h(async (req, res) => {
   const id = String(req.body.id ?? "").trim(), password = String(req.body.password ?? "");
   const errs = {};
@@ -30,10 +30,9 @@ app.post("/api/login", h(async (req, res) => {
 }));
 app.get("/api/me", auth, (req, res) => res.json({ role: req.user.role, id: req.user.id, name: req.user.name }));
 
-app.use("/api/requests", requests);   // major table: access_request (5 CRUD routes + staff review)
-app.use("/api", workflow);            // lookups, assignments, incidents, units, maintenance, reports
+app.use("/api/requests", requests);  
+app.use("/api", workflow);      
 
-// Run a normal server on your laptop; on Vercel, export the app instead
 if (!process.env.VERCEL) {
   const PORT = process.env.PORT || 3000;
   app.listen(PORT, () => console.log(`API running at http://localhost:${PORT}`));
